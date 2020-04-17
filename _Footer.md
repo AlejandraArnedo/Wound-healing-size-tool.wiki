@@ -1,1 +1,1 @@
-**Figure 1. Overall process of the image segmentation algorithm. **
+ 
