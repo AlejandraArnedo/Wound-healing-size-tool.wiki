@@ -6,5 +6,15 @@
 ### **Figure 1**. Examples
 
 
+# **New version**
+
+Includes an additional button that allows non-identified areas, selected manually [Wound_healing_size_tool_update](https://github.com/AlejandraArnedo/Wound-healing-size-tool/blob/6210027c8dec7a346bd0a39da37c8d8facf7270d/Wound_healing_size_tool_updated.zip).
+
+![### **Figure 2**. Analysis of non-identified areas, selected manually.](https://github.com/AlejandraArnedo/Wound-healing-size-tool/blob/6210027c8dec7a346bd0a39da37c8d8facf7270d/Imagen3.jpg)
+
+
+
+
 # **Reference**
-Suarez-Arnedo, A., Figueroa, F. T., Clavijo, C., Arbeláez, P., Cruz, J. C., & Munoz, C. (2020). An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays. bioRxiv.
+Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J. C., & Muñoz-Camargo, C. (2020). An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays. PloS one, 15(7), e0232565.
+
