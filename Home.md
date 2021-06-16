@@ -8,7 +8,7 @@
 
 # **New version**
 
-Includes an additional button that allows non-identified areas, selected manually [Wound_healing_size_tool_update](https://github.com/AlejandraArnedo/Wound-healing-size-tool/blob/6210027c8dec7a346bd0a39da37c8d8facf7270d/Wound_healing_size_tool_updated.zip).
+Includes an additional button that allows non-identified areas, selected manually [Wound_healing_size_tool_update](https://github.com/AlejandraArnedo/Wound-healing-size-tool/blob/6210027c8dec7a346bd0a39da37c8d8facf7270d/Wound_healing_size_tool_updated.zip?raw=true).
 
 ![### **Figure 2**. Analysis of non-identified areas, selected manually.](https://github.com/AlejandraArnedo/Wound-healing-size-tool/blob/6210027c8dec7a346bd0a39da37c8d8facf7270d/Imagen3.jpg)
 ### **Figure 2**. Analysis of non-identified areas, selected manually.
