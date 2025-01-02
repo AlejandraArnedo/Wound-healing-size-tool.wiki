@@ -15,6 +15,12 @@ Includes an additional button that allows non-identified areas, selected manuall
 
 
 
+# **Tutorial**
+
+https://www.youtube.com/watch?v=OgzyJJi-0Ik 
+  / @johanna.m.dela-cruz  
+
 # **Reference**
 Suarez-Arnedo, A., Torres Figueroa, F., Clavijo, C., Arbeláez, P., Cruz, J. C., & Muñoz-Camargo, C. (2020). An image J plugin for the high throughput image analysis of in vitro scratch wound healing assays. PloS one, 15(7), e0232565.
+
 
